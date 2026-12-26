@@ -1,0 +1,524 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cyber Shield India - Learn cybersecurity, detect suspicious links and protect your digital identity.">
+    <meta name="theme-color" content="#080d1b">
+
+    <title>Cyber Shield India | Chandan Kumar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <a href="#home" class="logo">
+        🛡 CYBER<span>SHIELD</span> INDIA
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#learn">Learning</a>
+        <a href="#tools">Security Tools</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#account">Login</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="tag">
+            ● NEXT GENERATION CYBER SECURITY PLATFORM
+        </div>
+
+        <h1>
+            Stay Safe.<br>
+            <span>Stay Cyber Smart.</span>
+        </h1>
+
+        <p class="hero-description">
+            Protect your digital identity. Detect online threats.
+            Build a safer digital future with cybersecurity awareness.
+        </p>
+
+        <div class="creator">
+
+            <div class="creator-label">
+                DESIGNED & DEVELOPED BY
+            </div>
+
+            <div class="creator-name">
+                CHANDAN KUMAR
+            </div>
+
+            <div class="creator-line"></div>
+
+            <div class="creator-subtitle">
+                FOUNDER • CREATOR • DEVELOPER
+            </div>
+
+        </div>
+
+        <div class="hero-buttons">
+            <a href="#tools" class="btn">
+                Explore Security Tools →
+            </a>
+
+            <a href="#learn" class="btn secondary">
+                Start Learning
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+
+        <div class="main-shield">🛡️</div>
+
+        <div class="floating-card card-one">
+            🔐 Secure Identity
+        </div>
+
+        <div class="floating-card card-two">
+            ⚡ Digital Protection
+        </div>
+
+        <div class="floating-card card-three">
+            🛡 Online Safety
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STATISTICS -->
+<section class="stats">
+
+    <div>
+        <h2>24/7</h2>
+        <p>Cyber Awareness</p>
+    </div>
+
+    <div>
+        <h2>100%</h2>
+        <p>Safety First</p>
+    </div>
+
+    <div>
+        <h2>ONE</h2>
+        <p>Secure Digital India</p>
+    </div>
+
+</section>
+
+<!-- LEARNING SECTION -->
+<section class="section" id="learn">
+
+    <div class="section-heading">
+
+        <span>KNOWLEDGE CENTER</span>
+
+        <h2>Cybersecurity Learning</h2>
+
+        <p>
+            Learn how to identify and prevent online threats.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <div class="icon">🎣</div>
+            <h3>Phishing Attacks</h3>
+            <p>Identify fake emails, websites and suspicious links.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">🔐</div>
+            <h3>Password Security</h3>
+            <p>Learn strong passwords and account protection.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">📱</div>
+            <h3>Online Fraud</h3>
+            <p>Understand UPI scams, OTP fraud and fake calls.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">🌐</div>
+            <h3>Safe Browsing</h3>
+            <p>Learn safe internet browsing and digital privacy.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">🦠</div>
+            <h3>Malware Awareness</h3>
+            <p>Understand malicious apps and unsafe downloads.</p>
+        </article>
+
+        <article class="card">
+            <div class="icon">📲</div>
+            <h3>Social Media Safety</h3>
+            <p>Protect your online identity and personal information.</p>
+        </article>
+
+    </div>
+
+    <!-- AUDIO AND VIDEO -->
+    <div class="learning-panel">
+
+        <div>
+
+            <span class="tag">HINDI AUDIO LEARNING</span>
+
+            <h3>Cyber Safety Audio Lessons</h3>
+
+            <p>
+                Listen to cybersecurity awareness lessons in Hindi.
+            </p>
+
+            <button onclick="audio()">
+                ▶ Play Hindi Audio
+            </button>
+
+            <button
+                class="secondary-button"
+                onclick="speechSynthesis.cancel()">
+                Stop Audio
+            </button>
+
+        </div>
+
+        <div>
+
+            <span class="tag">VIDEO LEARNING</span>
+
+            <h3>Hindi Cybersecurity Videos</h3>
+
+            <p>
+                Explore educational videos about online safety.
+            </p>
+
+            <a
+                class="btn"
+                href="https://www.youtube.com/results?search_query=cyber+security+awareness+hindi"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Watch Videos ↗
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECURITY TOOLS -->
+<section class="section dark-section" id="tools">
+
+    <div class="section-heading">
+
+        <span>SMART PROTECTION CENTER</span>
+
+        <h2>Cyber Security Tools</h2>
+
+        <p>
+            Check suspicious content before trusting it.
+        </p>
+
+    </div>
+
+    <div class="cards">
+
+        <!-- LINK CHECKER -->
+        <article class="card tool-card">
+
+            <div class="icon">🔗</div>
+
+            <h3>Suspicious Link Checker</h3>
+
+            <p>
+                Check URLs for common warning signs.
+            </p>
+
+            <input
+                id="link"
+                type="text"
+                placeholder="Paste website URL"
+                autocomplete="off">
+
+            <button onclick="checkLink()">
+                Analyze Link
+            </button>
+
+            <p id="lr" class="result" aria-live="polite"></p>
+
+        </article>
+
+        <!-- SPAM CHECKER -->
+        <article class="card tool-card">
+
+            <div class="icon">💬</div>
+
+            <h3>Spam Message Detector</h3>
+
+            <p>
+                Identify common suspicious message patterns.
+            </p>
+
+            <textarea
+                id="msg"
+                placeholder="Paste suspicious message"
+                rows="4"></textarea>
+
+            <button onclick="checkSpam()">
+                Check Message
+            </button>
+
+            <p id="mr" class="result" aria-live="polite"></p>
+
+        </article>
+
+        <!-- PASSWORD CHECKER -->
+        <article class="card tool-card">
+
+            <div class="icon">🔑</div>
+
+            <h3>Password Strength Checker</h3>
+
+            <p>
+                Evaluate password strength locally.
+            </p>
+
+            <input
+                id="pass"
+                type="password"
+                placeholder="Enter test password"
+                autocomplete="off">
+
+            <button onclick="checkPass()">
+                Check Strength
+            </button>
+
+            <p id="pr" class="result" aria-live="polite"></p>
+
+        </article>
+
+    </div>
+
+    <p class="notice">
+        Security checks are educational and cannot guarantee
+        a website or message is safe. Never enter real passwords,
+        OTPs or banking PINs.
+    </p>
+
+</section>
+
+<!-- QUIZ -->
+<section class="section" id="quiz">
+
+    <div class="section-heading">
+
+        <span>TEST YOUR KNOWLEDGE</span>
+
+        <h2>Cybersecurity Quiz</h2>
+
+        <p>
+            Challenge yourself with cybersecurity questions.
+        </p>
+
+    </div>
+
+    <div class="quiz-box">
+
+        <div class="quiz-top">
+
+            <span>KNOWLEDGE TEST</span>
+
+            <span>
+                Score: <b id="score">0</b>
+            </span>
+
+        </div>
+
+        <h3 id="question">
+            Start your quiz now!
+        </h3>
+
+        <div id="answers"></div>
+
+        <p id="feedback" aria-live="polite"></p>
+
+        <p class="quiz-note">
+            Correct answer: +1 | Wrong answer: 0
+        </p>
+
+        <button onclick="startQuiz()">
+            Start New Quiz
+        </button>
+
+        <button
+            class="secondary-button"
+            onclick="nextQuestion()">
+
+            Next Question →
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ACCOUNT -->
+<section class="section dark-section" id="account">
+
+    <div class="section-heading">
+
+        <span>MEMBER ACCESS</span>
+
+        <h2>Login / Create Account</h2>
+
+        <p>
+            Access your Cyber Shield account.
+        </p>
+
+    </div>
+
+    <div class="account-box">
+
+        <h3>Welcome to Cyber Shield India</h3>
+
+        <input
+            id="name"
+            type="text"
+            placeholder="Full Name"
+            autocomplete="name">
+
+        <input
+            id="email"
+            type="email"
+            placeholder="Email Address"
+            autocomplete="email">
+
+        <input
+            id="password"
+            type="password"
+            placeholder="Password (minimum 8 characters)"
+            autocomplete="current-password">
+
+        <button
+            onclick="signup()"
+            type="button">
+
+            Create Account
+
+        </button>
+
+        <button
+            class="secondary-button"
+            onclick="login()"
+            type="button">
+
+            Login
+
+        </button>
+
+        <button
+            class="secondary-button"
+            onclick="logout()"
+            type="button">
+
+            Logout
+
+        </button>
+
+        <p id="status" aria-live="polite">
+            Guest User
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CYBER CRIME HELP -->
+<section class="section">
+
+    <div class="emergency">
+
+        <h2>Need Cyber Crime Help?</h2>
+
+        <p>
+            India Cyber Fraud Helpline:
+            <strong>1930</strong>
+        </p>
+
+        <a
+            href="https://cybercrime.gov.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn">
+
+            Official Cyber Crime Portal ↗
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <h2>🛡 CYBER SHIELD INDIA</h2>
+
+    <p>
+        Stay Alert. Stay Protected. Stay Cyber Smart.
+    </p>
+
+    <p>
+        Independent Cybersecurity Awareness Project
+    </p>
+
+    <small>
+        Not an official government website.
+    </small>
+
+    <p>
+        Designed & Developed by
+        <strong>CHANDAN KUMAR</strong>
+    </p>
+
+    <small>
+        © 2026 Cyber Shield India. All Rights Reserved.
+    </small>
+
+</footer>
+
+<!-- SUPABASE LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- SUPABASE CONFIGURATION -->
+<script src="assets/config.js"></script>
+
+<!-- MAIN APPLICATION -->
+<script src="app.js"></script>
+
+</body>
+</html>
